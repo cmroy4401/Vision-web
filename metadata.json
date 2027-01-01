@@ -1,0 +1,10 @@
+{
+  "name": "Vision",
+  "description": "Vision AI voice and chat assistant with animated HUD Reactor Orb, live audio streaming, interactive chat with attachments, routines, memory, and code workspace.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

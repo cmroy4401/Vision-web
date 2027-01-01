@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & temporary files
+*.log
+.DS_Store
+.playwright-cli/
+
+# Editor files
+.idea/
+.vscode/
+*.iml
